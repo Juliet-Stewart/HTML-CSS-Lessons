@@ -1,0 +1,50 @@
+html{
+    background-color: black;
+}
+
+body{
+    background-color: darkred;
+    text-align: center;
+}
+
+h1{
+    color: rgb(82, 3, 0);
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    text-align: center;
+}
+
+h3{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    
+}
+
+p{
+    font-family:'papyrus';
+    
+}
+
+img{
+    height: 45%;
+    width: 45%;
+}
+
+
+nav {
+    background-color: maroon;
+}
+
+nav ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav li{
+    display: inline;
+    margin-right: 20px;
+}
+
+nav a{
+    color: black;
+    text-decoration: none;
+}
